@@ -1,0 +1,24 @@
+{
+  "id": "a_twins",
+  "name": "A. Twins",
+  "platform": "Codeforces",
+  "url": "https://codeforces.com/problemset/problem/160/A",
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "tests": [
+    {
+      "id": 1,
+      "kind": "sample",
+      "input": "2\n3 3\n",
+      "expected_output": "2\n"
+    },
+    {
+      "id": 2,
+      "kind": "sample",
+      "input": "3\n2 1 2\n",
+      "expected_output": "2\n"
+    }
+  ],
+  "language": "rust",
+  "source_file": "a_twins.rs"
+}
