@@ -1,0 +1,18 @@
+[
+  {
+    "label": "CPH: Open Test Panel",
+    "command": "zed-cph",
+    "args": ["--workspace", "$ZED_WORKTREE_ROOT/src/bin", "ui"],
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "use_new_terminal": false,
+  },
+  {
+    "label": "CPH: Run Active File",
+    "command": "zed-cph",
+    "args": ["--workspace", "$ZED_WORKTREE_ROOT/src/bin", "run", "$ZED_FILE"],
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "use_new_terminal": false,
+  },
+]
