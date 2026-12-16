@@ -1,0 +1,30 @@
+{
+  "id": "a_case_of_the_zeros_and_ones",
+  "name": "A. Case of the Zeros and Ones",
+  "platform": "Codeforces",
+  "url": "https://codeforces.com/problemset/problem/556/A",
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "tests": [
+    {
+      "id": 1,
+      "kind": "sample",
+      "input": "4\n1100\n",
+      "expected_output": "0\n"
+    },
+    {
+      "id": 2,
+      "kind": "sample",
+      "input": "5\n01010\n",
+      "expected_output": "1\n"
+    },
+    {
+      "id": 3,
+      "kind": "sample",
+      "input": "8\n11101111\n",
+      "expected_output": "6\n"
+    }
+  ],
+  "language": "rust",
+  "source_file": "a_case_of_the_zeros_and_ones.rs"
+}
