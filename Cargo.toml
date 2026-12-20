@@ -1,7 +1,7 @@
 [workspace]
 resolver = "2"
 members = ["*"]
-exclude = ["target",".git"]
+exclude = ["target",".git", "cph"]
 
 [profile.release]
 opt-level = 3
