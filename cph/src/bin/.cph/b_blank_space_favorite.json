@@ -1,0 +1,18 @@
+{
+  "id": "b_blank_space_favorite",
+  "name": "B. Blank Space☆Favorite",
+  "platform": "Codeforces",
+  "url": "https://codeforces.com/problemset/problem/1829/B",
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "tests": [
+    {
+      "id": 1,
+      "kind": "sample",
+      "input": "5\n5\n1 0 0 1 0\n4\n0 1 1 1\n1\n0\n3\n1 1 1\n9\n1 0 0 0 1 0 0 0 1\n",
+      "expected_output": "2\n1\n1\n0\n3\n"
+    }
+  ],
+  "language": "rust",
+  "source_file": "b_blank_space_favorite.rs"
+}
