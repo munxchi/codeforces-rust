@@ -23,10 +23,6 @@ name = "elephant"
 version = "0.1.0"
 
 [[package]]
-name = "football"
-version = "0.1.0"
-
-[[package]]
 name = "love_story"
 version = "0.1.0"
 
