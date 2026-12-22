@@ -1,0 +1,18 @@
+{
+  "id": "b_the_last_piece",
+  "name": "B. The Last Piece",
+  "platform": "Codeforces",
+  "url": "https://codeforces.com/contest/2304/problem/B",
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "tests": [
+    {
+      "id": 1,
+      "kind": "sample",
+      "input": "9\nLS\nSL\nSLS\nLLS\nSSL\nSSS\nLSS\nSLSS\nSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS\n",
+      "expected_output": "4\n-1\n9\n5\n-1\n15\n8\n17\n2251799813685247\n"
+    }
+  ],
+  "language": "rust",
+  "source_file": "b_the_last_piece.rs"
+}
