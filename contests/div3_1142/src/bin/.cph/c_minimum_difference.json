@@ -1,0 +1,18 @@
+{
+  "id": "c_minimum_difference",
+  "name": "C. Minimum Difference",
+  "platform": "Codeforces",
+  "url": "https://codeforces.com/contest/2304/problem/C",
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "tests": [
+    {
+      "id": 1,
+      "kind": "sample",
+      "input": "7\n1 7\n3 6\n4 12\n4 9\n2 4\n5 20\n1 1\n",
+      "expected_output": "7\n1 2 3\n4 1 5 2\n-1\n1 3\n2 3 4 5 6\n1\n"
+    }
+  ],
+  "language": "rust",
+  "source_file": "c_minimum_difference.rs"
+}
