@@ -1,0 +1,18 @@
+{
+  "id": "b_stable_wall",
+  "name": "B. Stable Wall",
+  "platform": "Codeforces",
+  "url": "https://codeforces.com/contest/2305/problem/B",
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "tests": [
+    {
+      "id": 1,
+      "kind": "sample",
+      "input": "7\n4 4\n#..#\n####\n...#\n#..#\n2 2\n#.\n.#\n1 3\n...\n4 1\n#\n.\n#\n.\n3 3\n##.\n#..\n.##\n3 2\n#.\n##\n..\n2 3\n##.\n..#\n",
+      "expected_output": "YES\nNO\nYES\nYES\nNO\nYES\nNO\n"
+    }
+  ],
+  "language": "rust",
+  "source_file": "b_stable_wall.rs"
+}
