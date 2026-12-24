@@ -1,0 +1,24 @@
+{
+  "id": "a_chat_room",
+  "name": "A. Chat room",
+  "platform": "Codeforces",
+  "url": "https://codeforces.com/problemset/problem/58/A",
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "tests": [
+    {
+      "id": 1,
+      "kind": "sample",
+      "input": "ahhellllloou\n",
+      "expected_output": "YES\n"
+    },
+    {
+      "id": 2,
+      "kind": "sample",
+      "input": "hlelo\n",
+      "expected_output": "NO\n"
+    }
+  ],
+  "language": "rust",
+  "source_file": "a_chat_room.rs"
+}
