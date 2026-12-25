@@ -1,0 +1,18 @@
+{
+  "id": "a_orac_and_factors",
+  "name": "A. Orac and Factors",
+  "platform": "Codeforces",
+  "url": "https://codeforces.com/problemset/problem/1350/A",
+  "time_limit_ms": 2000,
+  "memory_limit_mb": 256,
+  "tests": [
+    {
+      "id": 1,
+      "kind": "sample",
+      "input": "3\n5 1\n8 2\n3 4\n",
+      "expected_output": "10\n12\n12\n"
+    }
+  ],
+  "language": "rust",
+  "source_file": "a_orac_and_factors.rs"
+}
